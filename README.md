@@ -6,7 +6,7 @@ I'm a developer focused on building practical, thoughtful software and exploring
 
 ### 🔧 Featured Projects
 
-- **[peacekeys](https://github.com/RaulRod123/peacekeys)** — *My flagship project.* Focused on creating a calm, intentional, and user-centered experience. *(Tip: replace this sentence with 1 line on the exact tech stack or problem it solves!)*
+- **[peacekeys](https://github.com/RaulRod123/peacekeys)** — *My flagship project.* Focused on creating a calm, intentional, and user-centered experience. A calm, welcoming space for anyone to learn and improve their typing in an ever evolving digital world.
 - **[sales-analysis](https://github.com/RaulRod123/sales-analysis)** — Data analysis and insights exploring sales trends, performance metrics, and actionable reporting.
 
 ---
