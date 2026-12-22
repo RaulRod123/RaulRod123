@@ -1,34 +1,28 @@
-## Hi there 👋
->what is going on I say:
+# Hi, I'm Raul 👋
 
-| Rank | THINGS I LIKE |
-|-----:|---------------|
-|     1|   PIZZA       |
-|     2|   CHEESE      |
-|     3|   HOTDOGS     |
+I'm a developer focused on building practical, thoughtful software and exploring data-driven solutions. I care about clean architecture, clear documentation, and writing code that actually solves problems for the people using it.
 
+---
 
+### 🔧 Featured Projects
 
-<details>
-<summary>My top THINGS-TO-RANK</summary>
+- **[peacekeys](https://github.com/RaulRod123/peacekeys)** — *My flagship project.* Focused on creating a calm, intentional, and user-centered experience. *(Tip: replace this sentence with 1 line on the exact tech stack or problem it solves!)*
+- **[sales-analysis](https://github.com/RaulRod123/sales-analysis)** — Data analysis and insights exploring sales trends, performance metrics, and actionable reporting.
 
-YOUR TABLE
+---
 
-</details>
+### 🛠️ What I Bring to the Table
 
+- **Problem Solving:** Breaking down messy ideas into structured, maintainable code.
+- **Collaboration:** Always happy to contribute to interesting projects, exchange feedback, and learn from others.
+- **Continuous Learning:** Constantly refining my workflow and picking up better tools for the job.
 
+*(Feel free to swap in your specific languages/tools here — e.g., Python, JavaScript, SQL, Git)*
 
-<!--
-**RaulRod123/RaulRod123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📫 Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub:** [@RaulRod123](https://github.com/RaulRod123)
+
+Always open to interesting conversations, collaborations, and new ideas.
